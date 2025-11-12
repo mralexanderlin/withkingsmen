@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60">
+  <rect rx="12" width="60" height="60" fill="#0b5bd3"/>
+  <path d="M18 38l12-16 12 16" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="40" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#0b1220">Kingsmen</text>
+</svg>
