@@ -1,6 +1,0 @@
-# Local waitlist submissions (personal information) — never commit
-data/
-node_modules/
-.env
-.env.*
-.DS_Store
