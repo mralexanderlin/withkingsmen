@@ -490,3 +490,13 @@ input[type="tel"]:focus { outline: none; border-color: var(--forest-600); backgr
 .wl-after ol { margin: 0; padding-left: 20px; color: rgba(255,255,255,.82); font-size: .94rem; }
 .wl-after li + li { margin-top: 6px; }
 @media (max-width: 560px) { .seg-2 { grid-template-columns: 1fr; } .seg { grid-template-columns: 1fr; } }
+
+/* photo credits */
+.photo-note a, .fig-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.photo-note { max-width: 60%; text-align: right; z-index: 2; }
+.fig-note { left: 0; right: 0; bottom: 0; padding: 22px 12px 8px; text-align: right; line-height: 1.35; color: #fff; background: linear-gradient(to top, rgba(10,20,25,.72), rgba(10,20,25,0)); }
+.final-note { top: auto; bottom: 8px; font-size: .68rem !important; line-height: 1.35; color: rgba(255,255,255,.75); text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.cmp-img { display: block; width: 100%; max-width: 180px; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+.cmp-credits { font-size: .76rem; margin-top: 4px; }
+.cmp-credits a { color: inherit; }
+@media (max-width: 700px) { .photo-note { max-width: 90%; } }

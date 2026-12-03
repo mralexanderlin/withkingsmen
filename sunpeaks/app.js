@@ -290,7 +290,7 @@
       ["Best for", "bestFor"], ["Published lift-ticket prices (CAD, before tax)", ticketsCell],
     ];
     var html = "<thead><tr><th scope=\"col\" class=\"cmp-corner\">Compare</th>" + M.map(function (m) {
-      return '<th scope="col"' + (m.isPackage ? ' class="cmp-us"' : "") + ">" + esc(m.name) + '<span class="cmp-area">' + esc(m.area) + "</span>" + (m.isPackage ? '<span class="cmp-badge">Proposed getaway</span>' : "") + "</th>";
+      return '<th scope="col"' + (m.isPackage ? ' class="cmp-us"' : "") + ">" + (m.photo ? '<img class="cmp-img" src="' + esc(m.photo.src) + '" alt="' + esc(m.photo.alt) + '" width="480" height="300" loading="lazy" decoding="async" />' : "") + esc(m.name) + '<span class="cmp-area">' + esc(m.area) + "</span>" + (m.isPackage ? '<span class="cmp-badge">Proposed getaway</span>' : "") + "</th>";
     }).join("") + "</tr></thead><tbody>";
     ROWS.forEach(function (r) {
       html += '<tr><th scope="row">' + esc(r[0]) + "</th>" + M.map(function (m) {
@@ -303,6 +303,12 @@
     $("[data-cmp-notes]").textContent = "Lift-ticket prices are copied from each resort’s official website on " + checked +
       ". They are ticket prices — not package prices — and resorts change them often, so check before you buy. Single-day tickets, multi-day products and multi-visit passes are labelled separately and aren’t directly comparable with each other or with a three-night getaway. Season passes aren’t compared. " + CMP.travelNote +
       " Not affiliated with any resort listed.";
+    var credits = M.filter(function (m) { return m.photo; }).map(function (m) {
+      var ph = m.photo;
+      return esc(m.name) + ': <a href="' + esc(ph.source) + '" target="_blank" rel="noopener">' + esc(ph.author) + "</a>, " +
+        (ph.licenseUrl ? '<a href="' + esc(ph.licenseUrl) + '" target="_blank" rel="noopener">' + esc(ph.license) + "</a>, cropped" : esc(ph.license));
+    });
+    $("[data-cmp-credits]").innerHTML = "Photos (Wikimedia Commons): " + credits.join(" · ") + ".";
     var reg = $("[data-cmp-region]");
     reg.addEventListener("scroll", debounce(function () { track("compare_scroll", {}); }, 1500), { passive: true, once: true });
   }

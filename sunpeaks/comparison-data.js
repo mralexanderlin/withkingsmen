@@ -11,6 +11,7 @@
   mountains: [
     {
       id: "seymour",
+      photo: {"src": "img/cmp-seymour.webp", "alt": "A snowy ski run through snow-laden firs on Mount Seymour", "author": "Mike W.", "source": "https://commons.wikimedia.org/wiki/File:View_from_Mt_Seymour_(38530135175).jpg", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"},
       name: "Mount Seymour",
       area: "North Vancouver",
       travel: "≈ 30–45 min",
@@ -32,6 +33,7 @@
     },
     {
       id: "grouse",
+      photo: {"src": "img/cmp-grouse.webp", "alt": "The Grouse Mountain Skyride tower above Vancouver in late-season snow", "author": "PhilipRJ 89", "source": "https://commons.wikimedia.org/wiki/File:Grouse_Mountain_View.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"},
       name: "Grouse Mountain",
       area: "North Vancouver",
       travel: "≈ 20–30 min to the base",
@@ -53,6 +55,7 @@
     },
     {
       id: "cypress",
+      photo: {"src": "img/cmp-cypress.webp", "alt": "The Cypress Mountain day lodge with a snowy roof at dusk", "author": "Leonardo.stabile", "source": "https://commons.wikimedia.org/wiki/File:Cypress_house.JPG", "license": "Public domain", "licenseUrl": null},
       name: "Cypress Mountain",
       area: "West Vancouver",
       travel: "≈ 30–45 min",
@@ -74,6 +77,7 @@
     },
     {
       id: "whistler",
+      photo: {"src": "img/cmp-whistler.webp", "alt": "A chairlift line through snow-covered trees on Whistler Mountain", "author": "Ruth Hartnup", "source": "https://commons.wikimedia.org/wiki/File:Stunning_views_from_the_Garbanzo_chair_(27264957999).jpg", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"},
       name: "Whistler Blackcomb",
       area: "Whistler",
       travel: "≈ 2 hours",
@@ -91,6 +95,7 @@
     },
     {
       id: "sunpeaks",
+      photo: {"src": "img/cmp-sunpeaks.webp", "alt": "A groomed ski slope through snowy spruce at Sun Peaks", "author": "Murray Foubister", "source": "https://commons.wikimedia.org/wiki/File:2010_Sun_Peaks_Winter16.jpg", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"},
       name: "Sun Peaks",
       area: "Near Kamloops, BC interior",
       travel: "≈ 4.5–5 hours (by our charter)",
