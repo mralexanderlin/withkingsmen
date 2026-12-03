@@ -60,6 +60,7 @@ Page flow: hero → what's included → why Sun Peaks → **family price calcula
 | `internal/leads/scoring.js` | Private lead scoring (0–100, tiers) | no* |
 | `internal/admin/` | Private admin dashboard (served by the dev server at `/admin/`) | no* |
 | `internal/docs/LEGAL-PRELAUNCH-CHECKLIST.md` | Licensing, transport, insurance, contracts, tax, privacy, CASL checklist | no* |
+| `internal/docs/OWNER-TODO.md` | **Start here:** what the organizer still needs to decide or set up before launch | no* |
 | `integrations/google-apps-script/` | **Production backend:** private Google Sheet + Apps Script | no* |
 | `server/` | Zero-dependency local dev server + shared validation | no* |
 | `tests/` | `npm test` — pricing, margin guard, calculator, backend, Apps Script parity | no* |
