@@ -1,0 +1,11 @@
+{
+  "name": "withkingsmen",
+  "private": true,
+  "description": "withkingsmen.com static site, including the Sun Peaks Family Mountain Escape waitlist (/sunpeaks/).",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev-server.mjs",
+    "dev:fail": "FORCE_ERROR=1 node server/dev-server.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
