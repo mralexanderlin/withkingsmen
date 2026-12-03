@@ -1,0 +1,75 @@
+{
+  "_readme": "PRIVATE planning assumptions for the Sun Peaks Family Mountain Escape. Edit values here (or via the local admin dashboard), then run `npm run build:pricing` to regenerate the public rate card. All figures are PRELIMINARY ESTIMATES, not supplier quotes. This folder is excluded from the published website (see _config.yml) but IS visible to anyone who can read the GitHub repository.",
+  "version": "2026-12-03.1",
+  "currency": "CAD",
+
+  "targetGrossMargin": 0.20,
+
+  "group": {
+    "_note": "Planned paying-participant mix. Each family occupies its own unit when its size fits unitCapacity. 2 families of 5 + 5 families of 4 = 30 participants in 7 units (avg 4.29 people per unit).",
+    "plannedFamilies": [
+      { "count": 2, "adults": 2, "children": 3 },
+      { "count": 5, "adults": 2, "children": 2 }
+    ],
+    "staff": 1,
+    "_staffNote": "Dedicated trip coordinator (not a paying participant). Needs a coach seat. Coordinator accommodation is NOT yet costed separately — confirm (see accommodation.staffUnits)."
+  },
+
+  "accommodation": {
+    "nightlyRatePerUnit": 450,
+    "nights": 3,
+    "unitCapacity": 6,
+    "staffUnits": 0,
+    "status": "estimate",
+    "_note": "7 units x $450 x 3 nights = $9,450 at the planned mix. unitCapacity (max people per unit) is a PLANNING ASSUMPTION — confirm with the accommodation supplier. Taxes/fees on accommodation are assumed to be inside the nightly rate — confirm."
+  },
+
+  "transport": {
+    "charterAllowance": 7000,
+    "stressTestAllowance": 9000,
+    "coachSeats": 36,
+    "status": "allowance",
+    "_note": "Preliminary allowance until a written return Vancouver–Sun Peaks quote is received (see internal/suppliers/suppliers.json). A 24-seat vehicle is insufficient."
+  },
+
+  "fixedCosts": [
+    { "id": "admin", "label": "Administration and activity materials", "amount": 1000, "status": "estimate" },
+    { "id": "risk", "label": "Insurance, permits, payment fees and contingency", "amount": 1500, "status": "allowance" }
+  ],
+
+  "variableCostsPerParticipant": [],
+
+  "paymentFeeRate": 0,
+  "_paymentFeeNote": "Set e.g. 0.029 if card fees are NOT already inside the fixed 'risk' allowance. Fees are modelled as a % of revenue.",
+
+  "pricing": {
+    "anchorPricePerParticipant": 799,
+    "_anchorNote": "Proposed public anchor. Set to null to let the engine choose the lowest charm price that meets the target margin. The build refuses to publish an anchor below the required price.",
+    "rounding": { "increment": 50, "offset": 1 },
+    "rates": {
+      "adult": "base",
+      "child": "base",
+      "teen": "adult",
+      "infant": null
+    },
+    "_ratesNote": "'base' = anchor price per participant. child = ages 3–12, teen = 13+, infant = under 3. null = not yet confirmed: the calculator will ask the family to request a customized estimate rather than invent a price.",
+    "standardPartySize": { "min": 4, "max": 6 },
+    "_standardPartyNote": "Families inside this size range pay the per-participant rates. Smaller families (or families needing a second unit) receive an engine-calculated unit supplement so that family alone still meets the target margin (labelled as an estimate on the site).",
+    "smallPartyPolicy": "supplement",
+    "largePartyPolicy": "supplement",
+    "maxAdults": 6,
+    "maxChildren": 6
+  },
+
+  "taxes": {
+    "gstRate": 0.05,
+    "treatmentConfirmed": false,
+    "_note": "Prices are modelled EXCLUDING GST/applicable taxes. GST collected is not revenue. Confirm tax treatment of the package with an accountant before publishing tax-inclusive prices."
+  },
+
+  "scenarioParticipants": [20, 25, 30, 35, 40],
+  "sensitivity": {
+    "nightlyRates": [400, 450, 500, 550],
+    "charterCosts": [6000, 7000, 8000, 9000, 10000]
+  }
+}
