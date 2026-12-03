@@ -1,0 +1,14 @@
+{
+  "name": "withkingsmen",
+  "private": true,
+  "description": "withkingsmen.com static site, including the Sun Peaks Family Mountain Escape interest list (/sunpeaks/).",
+  "scripts": {
+    "dev": "node server/dev-server.mjs",
+    "dev:fail": "FORCE_ERROR=1 node server/dev-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:pricing": "node internal/scripts/build-pricing.mjs",
+    "check:pricing": "node internal/scripts/build-pricing.mjs --check",
+    "build:workbook": "python3 internal/finance/build_workbook.py"
+  },
+  "engines": { "node": ">=18" }
+}
